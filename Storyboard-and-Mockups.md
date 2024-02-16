@@ -12,6 +12,6 @@ https://www.figma.com/file/Leiu7YK6LvR1RIh0f6yAdg/Storyboard?type=design&node-id
 
 
 Mockups
-![image](https://github.com/CMPUT301W24T10/QR_CHECK_IN/assets/122312823/0c3c42c6-6281-43d0-9fa4-cb354e87f2fe)
+![image](https://github.com/CMPUT301W24T10/QR_CHECK_IN/assets/122312823/5fc0ea91-f532-4945-99d3-6ebfb8366bf0)
 
 https://www.figma.com/file/8SEmE9KqBzF3I2DGgXQ1oN/Mockups?type=whiteboard&node-id=0-1&t=NAz9u6jK62D6HKf5-0 link to mockups
