@@ -1,1 +1,0 @@
-Working on creating XML Files and working basic UI layout according to storyboard
