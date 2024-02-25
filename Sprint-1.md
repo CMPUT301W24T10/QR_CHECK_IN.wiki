@@ -7,3 +7,6 @@
 ## Harveer
 - working on creating main activity and three fragments to create event and display event QR code, and navigation for these. 
 - create UML and model classes: event, attendee, user, organizer and database. 
+
+## Norah
+- Working on creating XML files and basic UI layouts.
