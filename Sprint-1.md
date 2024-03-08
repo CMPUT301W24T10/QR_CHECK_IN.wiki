@@ -10,3 +10,7 @@
 
 ## Norah
 - Working on creating XML files and basic UI layouts.
+
+##Sapandeep
+- tasked with setting up the Firestore database and setting up the connection between the database and code.
+- 
