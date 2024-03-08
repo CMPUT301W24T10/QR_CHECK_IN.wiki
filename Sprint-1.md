@@ -11,3 +11,5 @@
 ## Norah
 - Working on creating XML files and basic UI layouts.
 
+#Sapandeep Singh
+
