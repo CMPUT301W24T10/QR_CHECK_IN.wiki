@@ -6,4 +6,6 @@
 - Generated Firestore database and established connection between the code and database.
 - Modified UI layouts/xml files.
 - created QRCodeGenerator class to implement the generation of qr code.
+## Norah
+- Created XML layout files
 
