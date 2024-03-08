@@ -1,1 +1,0 @@
-Working on making the qr scanner ask for camera permissions and initiate scan
