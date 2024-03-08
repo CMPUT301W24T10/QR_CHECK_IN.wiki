@@ -1,1 +1,0 @@
-https://www.figma.com/file/Leiu7YK6LvR1RIh0f6yAdg/Storyboard?type=design&node-id=0%3A1&mode=design&t=WQO3YxQR23dZ9atx-1
