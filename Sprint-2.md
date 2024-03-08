@@ -5,7 +5,7 @@
 - Harveer: US 01.01.02,US 01.02.01
 - Norah: US 02.02.03,US 02.03.01
 - Tanay: US 02.02.01,US 02.02.02
-- Fahad: US 02.05.01,US 03.02.01
+- Fahad: US 02.06.01,US 03.02.01
 - shubham: US 02.04.01,US 01.03.01
 
 ## Sapandeep 
