@@ -10,7 +10,7 @@
 
 ## Sapandeep 
 - Finished integrating the schema of data in the database class.
-- Updated input_info_fragment.java and input_info_fragment.xml to upload the poster to the database.
-- reviewed other classes and fragments and updated them to deal with errors and edge cases.
+- Update input_info_fragment.java and input_info_fragment.xml to upload the poster to the database.
+- review other classes and fragments and update them to deal with errors and edge cases.
 
 
