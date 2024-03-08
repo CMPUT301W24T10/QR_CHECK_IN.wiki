@@ -14,6 +14,6 @@
 - review other classes and fragments and update them to deal with errors and edge cases.
 
 ## Fahad
-- Finished the geolocation button. When you press the button it asks for location permissions.
-- Made rough xml for Attendee selection page
+- work on geolocation button so it asks for location permission whoen you click it
+- Make rough xml for attendee selection page
 
