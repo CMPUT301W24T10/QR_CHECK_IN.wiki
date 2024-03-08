@@ -17,3 +17,6 @@
 
 ## Shubham
 - Working on creating basic layout and XML file for selected user story.
+
+## Fahad
+- Working on asking user for camera permissions and initiating scan.
