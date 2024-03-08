@@ -1,7 +1,7 @@
 # Sprint 1 :  19 feb - 23 feb
 
 ## Stories selected
-- US 01.01.01: Harveer, Sapan, Norah
+- US 01.01.01: Harveer, Sapandeep, Norah
 - US 02.01.01: Fahad, Tanay, Shubham
 
 ## Harveer
