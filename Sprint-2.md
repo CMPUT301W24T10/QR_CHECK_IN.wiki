@@ -13,4 +13,7 @@
 - Update input_info_fragment.java and input_info_fragment.xml to upload the poster to the database.
 - review other classes and fragments and update them to deal with errors and edge cases.
 
+## Fahad
+- Finished the geolocation button. When you press the button it asks for location permissions.
+- Made rough xml for Attendee selection page
 
