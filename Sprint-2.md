@@ -17,7 +17,7 @@
 - work on geolocation button so it asks for location permission when you click it
 - Make rough xml for attendee selection page
 
-##Norah
+## Norah
 - Create Edit Profile Page UI layout and necessary XML files
 - Create  Button to navigate to a fragment to update information
 - Create profile information fields that are editable and update after the user edits
