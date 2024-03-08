@@ -8,4 +8,6 @@
 - created QRCodeGenerator class to implement the generation of qr code.
 ## Norah
 - Created XML layout files
+## Fahad
+- Now able to ask for permissions when check in is clicked and the scan is initiated
 
