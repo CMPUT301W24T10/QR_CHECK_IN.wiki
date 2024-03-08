@@ -2,5 +2,5 @@
 
 ## Sapandeep: 
 - Created unit test for model classes
--Fixing and coordinating merghe into main
+- Fixing and coordinating merghe into main
 - US 01.04.01,US 01.01.01,US 01.06.01,US 04.06.01 are the primary responsibility of sapandeep
