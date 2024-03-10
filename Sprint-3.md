@@ -10,3 +10,8 @@
 - Create a fragment view displaying announcements
 - Integrate Firebase database to load event details and announcement details
 
+## Harveer
+- working on implementing US 01.02.01
+- taking responsibility to complete team members work: working on US 04.01.01, US 04.02.01 and US 04.04.01
+- need to write test cases for the implemented classes
+
