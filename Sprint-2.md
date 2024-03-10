@@ -22,3 +22,7 @@
 - Create  Button to navigate to a fragment to update information
 - Create profile information fields that are editable and update after the user edits
 
+## Harveer 
+- Need to make database schema for storage of user information and event
+- need to generate a QR code and show it to user
+
