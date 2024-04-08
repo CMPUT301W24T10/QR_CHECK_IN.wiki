@@ -1,7 +1,7 @@
 # Sprint 5
 
 ## Stories Assigned:
-- Norah: US 02.05.01, US 02.08.01
+- Norah: US 02.02.03
 - Sapandeep:
 - Harveer:
 - Tanay:  US 02.02.02
@@ -10,7 +10,7 @@
 
 
 ## Norah
-- Allow attendee to browse event posters/event details of other events.
-- Random profile picture generation based on name for a user.
+- Allow attendee to edit profile information
+- Button to navigate to a fragment to update information
 
 
