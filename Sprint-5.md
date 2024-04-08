@@ -2,7 +2,7 @@
 
 ## Stories Assigned:
 - Norah: US 02.02.03
-- Sapandeep:
+- Sapandeep: US 01.08.01, US 04.06.01
 - Harveer: US 04.05.01, US 01.09.01
 - Tanay:  US 02.02.02
 - Fahad: 
