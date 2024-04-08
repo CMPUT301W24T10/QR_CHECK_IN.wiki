@@ -13,4 +13,8 @@
 - Allow attendee to edit profile information
 - Button to navigate to a fragment to update information
 
+## Sapandeep
+- restructuring the firestore scema and related functions in order to adapt to the new implementation of app.
+- took over responsibilities of completing stories which other team members are finding difficuilty in.
+
 
