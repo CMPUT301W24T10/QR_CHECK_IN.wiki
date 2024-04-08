@@ -17,7 +17,7 @@
 - restructuring the firestore scema and related functions in order to adapt to the new implementation of app.
 - took over responsibilities of completing stories which other team members are finding difficuilty in.
 
-##Harveer
+## Harveer
 - A search bar to browse for profile by typing name.
 - A fragment view showing all the profiles with profile name.
 - Display how many times an attendee has checked into an event.
