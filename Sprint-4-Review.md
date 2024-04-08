@@ -1,4 +1,4 @@
-## Sprint 4 review:
+# Sprint 4 review:
 
 ## Norah:
 - Implemented announcements fragment to fetch from announcements firestore database.
