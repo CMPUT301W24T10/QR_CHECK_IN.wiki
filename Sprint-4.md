@@ -11,3 +11,7 @@
 ## Norah
 - Implement UI for announcements fragment and event details fragment
 - Impelement Backend integration to firestore to fetch announcements.
+
+## Sapandeep
+- Started working on user stories like promotional qr code,sign ups etc.
+- Re implementing and refractoring previous stories to adjust for the new decided storyboard of the app.
