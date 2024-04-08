@@ -11,3 +11,7 @@
 ## Norah 
 - Random profile picture generation based on name
 - Ensuring picture generatored changes when name is changed
+
+## Sapandeep
+- Started working on fetching user location and displaying it on a map.
+- Finished everything related to promotional qr code from sharing it to viewing event details wth it.
