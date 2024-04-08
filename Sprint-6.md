@@ -5,7 +5,7 @@
 - Sapandeep:US 02.09.01, US 04.03.01
 - Harveer:US 04.01.01, US 04.02.01 
 - Tanay: US 02.08.01
-- Fahad:
+- Fahad:---
 - shubham: US 02.03.01, US 01.03.01 
 
 ## Norah 
