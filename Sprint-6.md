@@ -8,6 +8,6 @@
 - Fahad:
 - shubham: US 02.03.01, US 01.03.01 
 
-##Norah 
+## Norah 
 - Random profile picture generation based on name
 - Ensuring picture generatored changes when name is changed
