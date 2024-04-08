@@ -1,7 +1,7 @@
 # Sprint 4 : 10th March - 16th March
 
 ## Stories selected
-- Sapandeep:US 04.06.01 , US 01.07.01
+- Sapandeep: US 01.07.01
 - Harveer: US 04.04.01, US 01.05.01
 - Norah: US 02.04.01
 - Tanay: US 02.02.01, US 02.02.02
