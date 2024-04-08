@@ -10,3 +10,7 @@
 ## Norah
 - Allow attendee to browse event posters/event details of other events.
 - Implement UI layout to display event details for all events
+
+# Sapandeep
+- Start working on creating a map and display user check in locations.
+- Helping improve the attendee page and implementing more functions like events list.
