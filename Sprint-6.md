@@ -3,7 +3,7 @@
 ## Stories Assigned
 - Norah: US 02.05.01
 - Sapandeep:
-- Harveer:
+- Harveer:US 04.01.01, US 04.02.01 
 - Tanay: US 02.08.01
 - Fahad:
 - shubham: US 02.03.01, US 01.03.01 
@@ -15,3 +15,8 @@
 ## Sapandeep
 - Started working on fetching user location and displaying it on a map.
 - Finished everything related to promotional qr code from sharing it to viewing event details wth it.
+
+## Harveer
+- Create admin view to remove events
+- a button to remove event and backend integration to update changes
+- a fragment displaying all the attendees with name and feature to remove selected profile.
