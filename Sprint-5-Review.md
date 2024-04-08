@@ -2,4 +2,6 @@
 
 ## Norah
 -  Created Browse Events Fragment that displays all events organized with their details
--  US 02.02.03 
+-  Allowed user to edit profile information
+-  On updating information, user is allowed to see the new information
+-  Set up Navigation 
