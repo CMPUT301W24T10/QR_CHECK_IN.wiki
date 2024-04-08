@@ -22,4 +22,7 @@
 - A fragment view showing all the profiles with profile name.
 - Display how many times an attendee has checked into an event.
 
+## Shubham
+- Create feedback changes to user interface to receive message from organizer
+- Work on implementing firebase messaging
 
