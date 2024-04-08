@@ -2,7 +2,7 @@
 
 ## Stories selected
 - Sapandeep:US 04.06.01 , US 01.07.01
-- Harveer:
+- Harveer: US 04.04.01, US 01.05.01
 - Norah: US 02.04.01
 - Tanay: US 02.02.01, US 02.02.02
 - Fahad: US 01.08.01
@@ -14,4 +14,10 @@
 
 ## Sapandeep
 - Started working on user stories like promotional qr code,sign ups etc.
-- Re implementing and refractoring previous stories to adjust for the new decided storyboard of the app.
+- Re implementing and refactoring previous stories to adjust for the new decided storyboard of the app.
+
+## Harveer
+- A fragment view to be able to browse events.
+- A search bar to search event by name //or QR code
+- Backend integration to search and fetch event details.
+- Add a view on event activity that updates in real-time and functionality to set milestones by organizers
