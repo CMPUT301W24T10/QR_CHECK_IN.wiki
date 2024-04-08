@@ -20,3 +20,7 @@
 - Create admin view to remove events
 - a button to remove event and backend integration to update changes
 - a fragment displaying all the attendees with name and feature to remove selected profile.
+
+## Shubham
+- Working on backend integration to receive notification on attendees app.
+- Edit UI for organizer to send notifications in the app
