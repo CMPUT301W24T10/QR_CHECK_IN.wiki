@@ -21,3 +21,7 @@
 - A search bar to search event by name //or QR code
 - Backend integration to search and fetch event details.
 - Add a view on event activity that updates in real-time and functionality to set milestones by organizers
+
+## Shubham
+- Create a user interface to add message for organizer
+- Backend integration to receive notification request from organizer
