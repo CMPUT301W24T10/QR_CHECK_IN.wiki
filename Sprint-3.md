@@ -1,4 +1,4 @@
-## Sprint 3 : 2nd March - 7 March
+# Sprint 3 : 2nd March - 7 March
 
 ## Sapandeep: 
 - Created unit test for model classes
