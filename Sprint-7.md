@@ -18,3 +18,8 @@
 ## Harveer
 - Create optional limit for the number of attendees that can sign up for an event.
 - Create listview for users that are signed up for this event
+
+## Shubham
+- Ensuring push notifications are received by attendees
+- Create custom notification and view of earlier send notifications in organizer view 
+- Setup navigation to send notification fragment
